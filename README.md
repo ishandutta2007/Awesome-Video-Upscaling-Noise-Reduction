@@ -68,6 +68,7 @@ The following table catalogs premier hosted SaaS platforms and developer APIs fo
 | **[Cutout.pro Video Enhancer](https://www.cutout.pro)** | **$20 Million** *(Est. Valuation)* | $5.00 / month *(for 40 credits)* | 5 free credits upon sign-up *(Process up to 15 seconds of low-res video upscaling to 1080p/4K)* | Cloud web API for video super-resolution, motion deblurring, temporal noise reduction, and video background removal. |
 | **[AVCLabs Video Enhancer AI](https://www.avclabs.com/video-enhancer-ai.html)** | **$15 Million** *(Est. Valuation)* | $39.95 / month *(or $299.90 lifetime)* | Free trial: 3 watermarked video exports *(Max 3 minutes per export, all AI models enabled)* | Multi-frame temporal video super-resolution, facial detail recovery, anime upscaler, and automated grain suppression. |
 | **[TensorPix AI](https://tensorpix.ai)** | **$8 Million** *(Est. Valuation)* | €11.00 / month *(for 50 compute credits)* | Free forever: 3 free credits upon sign-up *(Process up to 2 short video clips up to 1080p resolution)* | Web-based video upscaler and denoiser running 20+ specialized AI neural filters with cloud GPU acceleration. |
+| **[GenPlenty Video Upscaler](https://genplenty.com/video-upscaler)** | Not verified | $67.20 first year, then $96/year *(Lite, annual billing)* | No guaranteed free allowance. Promotional credits depend on eligibility. | Browser-based video upscaling with a choice to keep or remove the original audio and a credit estimate before processing. |
 
 ---
 
